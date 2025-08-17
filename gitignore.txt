@@ -1,0 +1,21 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Data
+*.zip
+*.tar
+*.tar.gz
